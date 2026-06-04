@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SB-8 测试页</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="test-page">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div id="cursorGlow" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="./">
+        <span>SB-8</span>
+        <small>测试页</small>
+      </a>
+      <nav class="nav" aria-label="测试导航">
+        <a href="index.html">维度介绍</a>
+        <a href="#test">开始作答</a>
+        <a href="#report">查看报告</a>
+        <span id="apiStatus" class="api-status">后端连接中</span>
+      </nav>
+    </header>
+
+    <main class="test-shell">
+      <section class="test-hero">
+        <div>
+          <p class="eyebrow">32 题短测版</p>
+          <h1>测出主要傻逼成分。</h1>
+          <p id="slogan" class="hero-text">正在加载题库。</p>
+        </div>
+        <aside class="test-panel">
+          <label class="name-field">
+            <span>分析对象</span>
+            <input id="subjectName" type="text" maxlength="24" placeholder="匿名对象" autocomplete="off" />
+          </label>
+          <div class="stats-strip" aria-label="测评状态">
+            <div>
+              <strong id="answeredCount">0</strong>
+              <span>已作答</span>
+            </div>
+            <div>
+              <strong>32</strong>
+              <span>短测题</span>
+            </div>
+            <div>
+              <strong>8</strong>
+              <span>行为维度</span>
+            </div>
+          </div>
+          <div class="button-row">
+            <button id="demoButton" class="primary-button" type="button">填入示例</button>
+            <button id="resetButton" class="ghost-button" type="button">清空重测</button>
+          </div>
+          <p class="notice">娱乐化行为观察原型，不是医学、心理或法律诊断。</p>
+        </aside>
+      </section>
+
+      <section class="signal-strip" aria-label="实时概览">
+        <div class="panel-title">
+          <span>实时信号</span>
+          <strong id="progressText">0 / 32</strong>
+        </div>
+        <div class="meter" aria-hidden="true">
+          <span id="progressBar"></span>
+        </div>
+        <div id="liveDimensions" class="live-dimensions"></div>
+      </section>
+
+      <section id="test" class="test-area" aria-label="SB-8 测评题">
+        <div class="section-head">
+          <p class="eyebrow">作答区</p>
+          <h2>逐项标记可观察行为。</h2>
+        </div>
+        <form id="testForm" class="question-list"></form>
+        <div class="submit-bar">
+          <span id="formHint">完成 32 题后生成报告。</span>
+          <button id="submitButton" class="primary-button" type="submit" form="testForm">生成报告</button>
+        </div>
+      </section>
+
+      <section id="report" class="report-area" aria-label="测评报告">
+        <div class="section-head">
+          <p class="eyebrow">报告</p>
+          <h2>傻逼画像输出。</h2>
+        </div>
+        <div id="emptyReport" class="empty-report">尚未生成报告。</div>
+        <div id="reportPanel" class="report-grid hidden">
+          <div class="score-panel report-card">
+            <span class="report-label">总傻逼值</span>
+            <strong id="totalScore" class="total-score">0 / 100</strong>
+            <em id="levelName">等级待定</em>
+            <p id="levelDescription"></p>
+          </div>
+
+          <div class="radar-panel report-card">
+            <canvas id="radarCanvas" width="460" height="460" aria-label="傻逼雷达图"></canvas>
+          </div>
+
+          <div class="diagnosis-panel report-card">
+            <span class="report-label">类型判断</span>
+            <h3 id="typeName">待生成</h3>
+            <p id="typeFeature"></p>
+            <p id="typePortrait"></p>
+          </div>
+
+          <div class="quote-panel report-card">
+            <span id="quoteTitle" class="report-label">今日清醒语录</span>
+            <blockquote id="quoteText">待生成</blockquote>
+            <p id="quoteFocus"></p>
+          </div>
+
+          <div class="components-panel report-card">
+            <span class="report-label">主要傻逼成分</span>
+            <ol id="topComponents"></ol>
+          </div>
+
+          <div class="advice-panel report-card">
+            <span class="report-label">相处建议</span>
+            <ul id="dangerList"></ul>
+            <ul id="strategyList"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="history-area" aria-label="历史报告">
+        <div class="section-head compact">
+          <p class="eyebrow">本机记录</p>
+          <h2>最近 10 份报告。</h2>
+        </div>
+        <div id="historyList" class="history-list"></div>
+      </section>
+    </main>
+
+    <script src="static-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>

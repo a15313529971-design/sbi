@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SB-8：傻逼八维量表</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="home-page">
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div id="cursorGlow" aria-hidden="true"></div>
+
+    <header class="topbar">
+      <a class="brand" href="./">
+        <span>SB-8</span>
+        <small>傻逼八维量表</small>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#dimensions">八个维度</a>
+        <a href="#zones">三域判断</a>
+        <a class="nav-action" href="test.html">开始测试</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="home-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">低质量人类行为雷达</p>
+          <h1>不是人格分类，是行为成本识别。</h1>
+          <p id="homeSlogan" class="hero-text">加载中。</p>
+          <div class="hero-actions">
+            <a class="primary-button" href="test.html">进入 32 题测试</a>
+            <a class="ghost-button" href="#dimensions">先看 8 个维度</a>
+          </div>
+        </div>
+
+        <div class="kinetic-board" aria-label="八维动态面板">
+          <div class="board-head">
+            <span>SB-I / INDEX</span>
+            <strong>8D</strong>
+          </div>
+          <div id="dimensionTicker" class="dimension-ticker"></div>
+          <div class="board-footer">
+            <span>认知</span>
+            <span>逻辑</span>
+            <span>情绪</span>
+            <span>自我</span>
+            <span>责任</span>
+            <span>边界</span>
+            <span>道德</span>
+            <span>纠错</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="intro-section" aria-label="系统说明">
+        <div class="section-head">
+          <p class="eyebrow">系统说明</p>
+          <h2>SB-8 看的是行为成本，不是给人贴终身标签。</h2>
+        </div>
+        <div class="intro-stack">
+          <article>
+            <span>01</span>
+            <h3>只评估可观察行为</h3>
+            <p>一个人是不是“让人觉得傻逼”，不能靠讨厌程度判断，而要看他在判断、表达、责任、边界和纠错上有没有稳定制造成本。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>八维拆解，不混成一团</h3>
+            <p>有人是认知差，有人是情绪失控，有人是责任外包。拆开之后，才知道该沟通、该留证据，还是该直接设边界。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>报告不是审判，是策略</h3>
+            <p>最终报告会给总分、雷达图、类型判断、主要成分和相处建议。目的不是骂赢谁，而是少被消耗、少踩坑。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="dimensions" class="dimension-showcase" aria-label="八个维度介绍">
+        <div class="section-head">
+          <p class="eyebrow">八个维度</p>
+          <h2>把“让人难受的行为”拆成可观察信号。</h2>
+        </div>
+        <div id="dimensionRail" class="dimension-rail"></div>
+      </section>
+
+      <section id="zones" class="zone-section" aria-label="三域判断">
+        <div class="section-head">
+          <p class="eyebrow">三域判断</p>
+          <h2>不是所有犯蠢都一样。</h2>
+        </div>
+        <div class="zone-grid">
+          <article class="zone-card">
+            <span>0-3</span>
+            <h3>傻而自知</h3>
+            <p>会犯蠢，会尴尬，但知道自己可能错，被提醒后能改。</p>
+          </article>
+          <article class="zone-card">
+            <span>4-6</span>
+            <h3>傻而扰民</h3>
+            <p>经常犯蠢，还喜欢输出，已经制造社交成本、情绪成本和沟通成本。</p>
+          </article>
+          <article class="zone-card">
+            <span>7-10</span>
+            <h3>傻而不改</h3>
+            <p>稳定输出、稳定伤人、稳定甩锅、稳定拒绝纠错，建议直接设边界。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="launch-section" aria-label="进入测试">
+        <p class="eyebrow">测试单独页面</p>
+        <h2>准备好了，再进入测评舱。</h2>
+        <p>主页只负责解释系统；32 题短测、雷达图、类型判断和相处建议都放在独立测试页。</p>
+        <a class="primary-button" href="test.html">打开测试页</a>
+      </section>
+    </main>
+
+    <script src="static-data.js" defer></script>
+    <script src="home.js" defer></script>
+  </body>
+</html>
